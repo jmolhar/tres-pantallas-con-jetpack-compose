@@ -26,13 +26,6 @@ fun PrimeraPantalla() {
     Scaffold(
         topBar = {
             Column {
-                TopAppBar(
-                    title = { },
-                    colors = TopAppBarDefaults.topAppBarColors(
-                        containerColor = Color(0xFF003D5B)
-                    )
-                )
-
                 Box(
                     modifier = Modifier
                         .fillMaxWidth()
